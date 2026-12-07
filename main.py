@@ -18,6 +18,12 @@ _NODE_NAMES = {
 
 
 def main() -> None:
+    # Windows 控制台以 UTF-8 输出，避免中文乱码
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
     question = " ".join(sys.argv[1:]).strip()
     if not question:
         print('用法: python main.py "研究主题"')
