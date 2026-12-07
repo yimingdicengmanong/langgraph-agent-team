@@ -1,5 +1,7 @@
 # 🤖 LangGraph 多智能体研究团队
 
+![CI](https://github.com/yimingdicengmanong/langgraph-agent-team/actions/workflows/ci.yml/badge.svg)
+
 基于 **Python + LangGraph** 的多智能体深度研究系统，核心亮点是**「评审-修订」反思循环**：
 研究结果先由 Critic 评审打分，不达标就自动让 Reviser 修订，循环直到达标才产出报告。
 
